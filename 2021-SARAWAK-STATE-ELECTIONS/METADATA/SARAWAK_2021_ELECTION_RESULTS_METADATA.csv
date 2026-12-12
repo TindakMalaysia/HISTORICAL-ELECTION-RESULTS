@@ -44,7 +44,7 @@ PSB,Parti Sarawak Bersatu (PSB)
 PSB CANDIDATE,Parti Sarawak Bersatu Candidate Name as per the Government Gazetter (Form 8)
 PSB CANDIDATE SEX,Male/Female Classification
 PSB CANDIDATE AGE,Age of Parti Sarawak Bersatu Candidate
-PSB CANDIDATE VOTE,Parti Sarawak Bersatu Valid Vote for the Candidate
+PSB VOTE,Parti Sarawak Bersatu Valid Vote for the Candidate
 PSB CANDIDATE LOST DEPOSIT,"Indicated if the contestant has lost deposit. If yes, value 'Lost Deposit' is affixed. If none, it is left blank"
 PBK,Parti Bumi Kenyalang (PBK)
 PBK CANDIDATE,Parti Bumi Kenyalang Candidate Name as per the Government Gazetter (Form 8)
