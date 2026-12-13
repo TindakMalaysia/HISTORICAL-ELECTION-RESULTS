@@ -45,3 +45,7 @@ General Citation Rule for all datasets (unless one intends to refer to individua
 
 *NOTICE OF UPDATE (24/11/2026)
 - Added the Sarawak DUN Election Summary
+
+*NOTICE OF UPDATE (13/12/2026)
+- Updated the Sarawak Women Representation file
+
